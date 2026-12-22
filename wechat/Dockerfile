@@ -1,4 +1,4 @@
-FROM jlesage/baseimage-gui:debian-13-v4.15.2
+FROM jlesage/baseimage-gui:debian-13-v4.15.4
 
 # Install WeChat.
 RUN set -eux; \
